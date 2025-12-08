@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ServicioProducto.Api/ServicioProducto.Api.csproj" />
+  <Project Path="ServicioTransaccion.Api/ServicioTransaccion.Api.csproj" />
+</Solution>
