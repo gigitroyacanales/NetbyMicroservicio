@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Netby - Backend 
 
 Proyectos Microservicios en .NET 8:
@@ -33,3 +34,6 @@ Proyectos Microservicios en .NET 8:
 	ServicioProducto.Api: https://localhost:5001/swagger/index.html
 	ServicioTransacciones.Api: https://localhost:5003/swagger/index.html
 - Realizar prueba.
+=======
+# NetbyMicroservicio
+>>>>>>> c1058c5bd412faea5a263cfca3251c73220cc068
